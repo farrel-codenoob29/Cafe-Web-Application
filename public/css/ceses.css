@@ -1,0 +1,410 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+
+/* Table Styles */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #6d7175;
+    color: #fff;
+    font-weight: bold;
+}
+
+.table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.table td .btn {
+    margin-right: 5px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+     /* Container for the menu cards */
+     .menu-cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    /* Individual card styling */
+    .card {
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Card image styling */
+    .card-image img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .card-image img:hover {
+        transform: scale(1.05);
+    }
+
+    /* Card content styling */
+    .card-content {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .card-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #333;
+    }
+
+    .card-description {
+        font-size: 0.95rem;
+        color: #666;
+    }
+
+    .card-price {
+        font-weight: 600;
+        color: #28a745; /* Green color for price */
+    }
+
+    .card-stock {
+        font-weight: 600;
+        color: #dc3545; /* Red color for stock */
+    }
+
+    /* Input styling */
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-top: 10px;
+    }
+
+    .input-group label {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #555;
+    }
+
+    .input-group input[type="number"] {
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 0.95rem;
+    }
+
+    /* edit */
+    .Btn {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100px;
+        height: 40px;
+        border: none;
+        padding: 0px 20px;
+        background-color: #0056b3;
+        color: white;
+        font-weight: 500;
+        cursor: pointer;
+        border-radius: 10px;
+        box-shadow: 5px 5px 0px #022b56;
+        transition-duration: .3s;
+      }
+
+      .svg {
+        width: 13px;
+        position: absolute;
+        right: -8px;
+        top: 14px;
+        margin-right: 20px;
+        fill: white;
+        transition-duration: .3s;
+      }
+
+      .Btn:hover {
+        color: transparent;
+      }
+
+      .Btn:hover svg {
+        right: 43%;
+        margin: 0;
+        padding: 0;
+        border: none;
+        transition-duration: .3s;
+      }
+
+      .Btn:active {
+        transform: translate(3px , 3px);
+        transition-duration: .3s;
+        box-shadow: 2px 2px 0px rgb(140, 32, 212);
+      }
+
+       /* hapus */
+  .nonselect {
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    background: red;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 5px 5px 0px rgb(0, 0, 0);
+    background: #e62222;
+   }
+
+   .nonselect, button span {
+    transition: 200ms;
+   }
+
+   .nonselect .text {
+    transform: translateX(10px);
+    color: white;
+    font-weight: bold;
+   }
+
+   .nonselect .icon {
+    position: absolute;
+    border-left: 1px solid #c41b1b;
+    transform: translateX(60px);
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+
+   .nonselect svg {
+    width: 15px;
+    mix-blend-mode: color-burn;
+    fill: #eee;
+   }
+
+   .nonselect:hover {
+    background: #ff3636;
+   }
+
+   .nonselect:hover .text {
+    color: transparent;
+   }
+
+   .nonselect:hover .icon {
+    width: 100px;
+    border-left: none;
+    transform: translateX(1px);
+   }
+
+   .nonselect:focus {
+    outline: none;
+   }
+
+   .nonselect:active .icon svg {
+    transform: scale(0.8);
+   }
+
+   /* hapus selesai */
+
+/* tambah dashboard */
+.button {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: 1px solid #0056b3;
+    background-color: #0056b3;
+  }
+
+  .button, .button__icon, .button__text {
+    transition: all 0.3s;
+  }
+
+  .button .button__text {
+    transform: translateX(30px);
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .button .button__icon {
+    position: absolute;
+    transform: translateX(230px);
+    height: 100%;
+    width: 39px;
+    background-color: #007bff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .button .svg {
+    transform: translateX(15px);
+    position: relative;
+    top: 0;
+    left: -5px;
+    width: 30px;
+    stroke: #fff;
+  }
+
+  .button:hover .svg {
+    transform: translateX(20px);
+  }
+
+  .button:hover {
+    background: #007bff;
+  }
+
+  .button:hover .button__text {
+    color: transparent;
+  }
+
+  .button:hover .button__icon {
+    width: 100%;
+    transform: translateX(0);
+  }
+
+  .button:active .button__icon {
+    background-color: #007bff;
+  }
+
+  .button:active {
+    border: 1px solid #007bff;
+  }
+
+
+  /* tambah */
+.tambah_tombol {
+    position: relative;
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: 1px solid #0056b3;
+    background-color: #0056b3;
+  }
+
+  .tambah_tombol, .tambah__icon, .tambah__teks {
+    transition: all 0.3s;
+  }
+
+  .tambah_tombol .tambah__teks {
+    transform: translateX(10px);
+    color: #fff;
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .tambah_tombol .tambah__icon {
+    position: absolute;
+    top: 0;
+    transform: translateX(5.8vh);
+    height: 100%;
+    width: 39px;
+    background-color: #007bff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .tambah .svg_tambah {
+    width: 30px;
+    stroke: #fff;
+  }
+
+  .tambah_tombol:hover {
+    background: #007bff;
+  }
+
+  .tambah_tombol:hover .tambah__teks {
+    color: transparent;
+  }
+
+  .tambah_tombol:hover .tambah__icon {
+    width: 50px;
+    transform: translateX(-4vh);
+  }
+
+  .tambah_tombol:active .tambah__icon {
+    background-color: #007bff;
+  }
+
+  .tambah_tombol:active {
+    border: 1px solid #007bff;
+  }
+
+
+
+
+

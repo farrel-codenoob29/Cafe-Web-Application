@@ -1,0 +1,85 @@
+/* Style utama untuk container */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul */
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Alert success */
+.alert-success {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-left: 5px solid #28a745;
+    border-radius: 5px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Tabel struk */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table thead {
+    background-color: #f0f0f0;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.table td {
+    font-size: 14px;
+}
+
+.table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Pesan keranjang kosong */
+.alert p {
+    font-size: 14px;
+    color: #ff6f61;
+    font-weight: 500;
+    text-align: center;
+}
+

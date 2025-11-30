@@ -1,0 +1,77 @@
+/* styles.css */
+body {
+    font-family: 'Arial', sans-serif; /* Gaya font yang elegan */
+    background-color: #f0f0f0; /* Warna latar belakang lembut */
+    margin: 0;
+    padding: 20px; /* Padding untuk keseluruhan halaman */
+}
+
+.container {
+    max-width: 600px; /* Maksimal lebar kontainer */
+    margin: auto; /* Menengahkan kontainer */
+    background: #ffffff; /* Latar belakang putih untuk form */
+    border-radius: 8px; /* Membuat sudut melengkung */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+    padding: 30px; /* Padding di dalam kontainer */
+}
+
+h1 {
+    text-align: center; /* Memusatkan judul */
+    color: #333; /* Warna teks untuk judul */
+    margin-bottom: 20px; /* Margin bawah untuk pemisahan dari konten */
+    font-size: 24px; /* Ukuran font yang besar untuk judul */
+}
+
+.form-group {
+    margin-bottom: 20px; /* Jarak antara setiap elemen form */
+}
+
+label {
+    display: block; /* Menampilkan label sebagai blok */
+    font-weight: bold; /* Menebalkan teks label */
+    margin-bottom: 5px; /* Jarak antara label dan input */
+    color: #555; /* Warna teks label */
+}
+
+.form-control {
+    width: 100%; /* Lebar penuh untuk input */
+    padding: 10px; /* Padding di dalam input */
+    border: 1px solid #ccc; /* Border abu-abu */
+    border-radius: 4px; /* Sudut melengkung untuk input */
+    transition: border-color 0.3s; /* Transisi untuk border */
+    font-size: 16px; /* Ukuran font untuk input */
+}
+
+.form-control:focus {
+    border-color: #007bff; /* Warna border saat fokus */
+    outline: none; /* Menghilangkan outline default */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Bayangan saat fokus */
+}
+
+.btn {
+    background-color: #007bff; /* Warna latar belakang tombol */
+    color: white; /* Warna teks tombol */
+    border: none; /* Menghilangkan border */
+    padding: 10px 15px; /* Padding untuk tombol */
+    border-radius: 4px; /* Sudut melengkung untuk tombol */
+    cursor: pointer; /* Mengubah kursor saat hover */
+    width: 100%; /* Lebar penuh tombol */
+    transition: background-color 0.3s; /* Transisi untuk warna latar belakang */
+    font-size: 16px; /* Ukuran font untuk tombol */
+}
+
+.btn:hover {
+    background-color: #2f6dae; /* Warna latar belakang tombol saat hover */
+}
+
+.img-preview {
+    margin: 10px 0; /* Margin di atas dan bawah gambar */
+    display: flex; /* Menggunakan flexbox untuk penempatan gambar */
+    justify-content: center; /* Memusatkan gambar */
+}
+
+.img-preview img {
+    max-width: 100%; /* Gambar responsif */
+    height: auto; /* Tinggi otomatis untuk menjaga proporsi */
+    border-radius: 4px; /* Sudut melengkung pada gambar */
+}

@@ -1,0 +1,121 @@
+/* Main container */
+.receipt-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+}
+
+/* Header */
+.receipt-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.receipt-header h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+}
+
+.receipt-header .status {
+    font-size: 16px;
+    color: #28a745;
+    margin-top: 10px;
+}
+
+/* Order list and table */
+.order-list {
+    margin-bottom: 40px;
+}
+
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+
+.order-table th,
+.order-table td {
+    padding: 15px;
+    text-align: left;
+    color: #555;
+}
+
+.order-table th {
+    background-color: #007bff;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.order-table td {
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.order-table tr:last-child td {
+    border-bottom: none;
+}
+
+.order-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Empty cart message */
+.empty-cart {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #dc3545;
+}
+
+/* Button */
+.back-button {
+    text-align: center;
+}
+
+.btn-return {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-return:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .receipt-wrapper {
+        padding: 20px;
+    }
+
+    .receipt-header h2 {
+        font-size: 28px;
+    }
+
+    .order-table {
+        font-size: 16px;
+    }
+
+    .order-table th,
+    .order-table td {
+        padding: 10px;
+    }
+
+    .btn-return {
+        width: 100%;
+        padding: 15px;
+    }
+}
